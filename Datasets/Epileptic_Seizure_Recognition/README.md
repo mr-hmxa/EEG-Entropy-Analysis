@@ -30,7 +30,7 @@ This dataset represents the second independent dataset investigation within a br
 
 **Dataset Reference:**
 
-[UCI Machine Learning Repository — Epileptic Seizure Recognition](https://archive.ics.uci.edu/ml/datasets/Epileptic+Seizure+Recognition)
+[UCI Machine Learning Repository — Epileptic Seizure Recognition](https://www.kaggle.com/datasets/harunshimanto/epileptic-seizure-recognition)
 
 ## 3. Dataset Structure
 
